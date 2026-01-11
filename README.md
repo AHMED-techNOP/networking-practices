@@ -141,17 +141,8 @@ networking-practices/
 - [LinkedIn Learning](https://www.linkedin.com/learning/)
 - [GitHub Docs](https://docs.github.com/)
 - [GitHub Explore](https://github.com/explore)
-- [Awesome Lists](https://github.com/sindresorhus/awesome)
-- [Daily.dev](https://daily.dev/)
-- [Meetup](https://www.meetup.com/)
-- [Stack Overflow](https://stackoverflow.com/)
-- [DEV Community](https://dev.to/)
-- [Reddit Programming Communities](https://www.reddit.com/r/programming/)
-- [Discord Developer Servers](https://disboard.org/servers/tag/programming)
 - [GitHub Profile Optimization on YouTube](https://www.youtube.com/results?search_query=github+profile+optimization)
-- [GeeksforGeeks: Networking for Developers](https://www.geeksforgeeks.org/networking-for-programmers/)
 
----
 
 ## Author
 **Ahmed Jebbari** – Talent at Zone01 Oujda  
